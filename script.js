@@ -1,4 +1,3 @@
-
 /* IMAGE CAROUSEL USING DOM */
 
 const heroSlides = document.querySelectorAll(".hero-slide");
